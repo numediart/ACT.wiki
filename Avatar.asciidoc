@@ -1,0 +1,146 @@
+Our basic avatar is called **Lou**.
+
+# Model
+
+This model is based on the [Cartoon Girl head](https://www.blendswap.com/blend/19180) by [OscarLeif](https://www.blendswap.com/profile/1325) available under CC-BY-NC license.
+
+# Armature
+
+![Lou's bones](https://raw.githubusercontent.com/wiki/numediart/ReVA-toolkit/images/joan_skeleton.png)
+
+This avatar has been made with Blender and contains many bones, listed below : 
+
+* cheekL, parent: head
+* cheekR, parent: head
+* chin, parent: jaw
+* collarboneL, parent: torso
+* collarboneR, parent: torso
+* commissureL, parent: jaw
+* commissureR, parent: jaw
+* eyeL, parent: head
+* eyeR, parent: head
+* eyebrow01L, parent: head
+* eyebrow01R, parent: head
+* eyebrow02L, parent: head
+* eyebrow02R, parent: head
+* eyebrow03L, parent: head
+* eyebrow03R, parent: head
+* forehead, parent: head
+* foreheadL, parent: head
+* foreheadR, parent: head
+* head, parent: neck02
+* jaw, parent: head
+* lid_externalL, parent: head
+* lid_externalR, parent: head
+* lid_internalL, parent: head
+* lid_internalR, parent: head
+* lower_lidL, parent: head
+* lower_lidR, parent: head
+* lower_lip, parent: jaw
+* lower_lipL, parent: jaw
+* lower_lipR, parent: jaw
+* muscle_lip01L, parent: head
+* muscle_lip01R, parent: head
+* muscle_lip02L, parent: head
+* muscle_lip02R, parent: head
+* neck01, parent: torso
+* neck02, parent: neck01
+* nose_tip, parent: head
+* nostrilL, parent: head
+* nostrilR, parent: head
+* tongue01, parent: jaw
+* tongue02, parent: tongue01
+* tongue03, parent: tongue02
+* torso
+* upper_lidL, parent: head
+* upper_lidR, parent: head
+* upper_lip, parent: head
+* upper_lipL, parent: head
+* upper_lipR, parent: head
+
+# Shape Keys
+
+Lou contains 82 shapes keys, based on the [Manual Bastioni Avatars] (https://github.com/animate1978/MB-Lab), listed below :
+
+. Expressions_abdomExpansion_max
+. Expressions_abdomExpansion_min
+. Expressions_browOutVertL_max
+. Expressions_browOutVertL_min
+. Expressions_browOutVertR_max
+. Expressions_browOutVertR_min
+. Expressions_browSqueezeL_max
+. Expressions_browSqueezeL_min
+. Expressions_browSqueezeR_max
+. Expressions_browSqueezeR_min
+. Expressions_browsMidVert_max
+. Expressions_browsMidVert_min
+. Expressions_cheekSneerL_max
+. Expressions_cheekSneerR_max
+. Expressions_chestExpansion_max
+. Expressions_chestExpansion_min
+. Expressions_eyeClosedL_max
+. Expressions_deglutition_max
+. Expressions_deglutition_min
+. Expressions_eyeClosedL_max
+. Expressions_eyeClosedL_min
+. Expressions_eyeClosedPressureL_max
+. Expressions_eyeClosedPressureL_min
+. Expressions_eyeClosedPressureR_max
+. Expressions_eyeClosedPressureR_min
+. Expressions_eyeClosedR_max
+. Expressions_eyeClosedR_min
+. Expressions_eyeSquintL_max
+. Expressions_eyeSquintL_min
+. Expressions_eyeSquintR_max
+. Expressions_eyeSquintR_min
+. Expressions_eyesHoriz_max
+. Expressions_eyesHoriz_min
+. Expressions_eyesVert_max
+. Expressions_eyesVert_min
+. Expressions_jawHoriz_max
+. Expressions_jawHoriz_min
+. Expressions_jawOut_max
+. Expressions_jawOut_min
+. Expressions_mouthBite_max
+. Expressions_mouthBite_min
+. Expressions_mouthChew_max
+. Expressions_mouthChew_min
+. Expressions_mouthClosed_max
+. Expressions_mouthClosed_min
+. Expressions_mouthHoriz_max
+. Expressions_mouthHoriz_min
+. Expressions_mouthInflated_max
+. Expressions_mouthInflated_min
+. Expressions_mouthLowerOut_max
+. Expressions_mouthLowerOut_min
+. Expressions_mouthOpenAggr_max
+. Expressions_mouthOpenAggr_min
+. Expressions_mouthOpenHalf_max
+. Expressions_mouthOpenLarge_max
+. Expressions_mouthOpenLarge_min
+. Expressions_mouthOpenO_max
+. Expressions_mouthOpenO_min
+. Expressions_mouthOpenTeethClosed_max
+. Expressions_mouthOpenTeethClosed_min
+. Expressions_mouthOpen_max
+. Expressions_mouthOpen_min
+. Expressions_mouthSmileL_max
+. Expressions_mouthSmileOpen2_max
+. Expressions_mouthSmileOpen2_min
+. Expressions_mouthSmileOpen_max
+. Expressions_mouthSmileOpen_min
+. Expressions_mouthSmileR_max
+. Expressions_mouthSmile_max
+. Expressions_mouthSmile_min
+. Expressions_nostrilsExpansion_max
+. Expressions_nostrilsExpansion_min
+. Expressions_pupilsDilatation_max
+. Expressions_pupilsDilatation_min
+. Expressions_tongueHoriz_max
+. Expressions_tongueHoriz_min
+. Expressions_tongueOutPressure_max
+. Expressions_tongueOut_max
+. Expressions_tongueOut_min
+. Expressions_tongueTipUp_max
+. Expressions_tongueVert_max
+. Expressions_tongueVert_min
